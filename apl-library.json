@@ -1,0 +1,20 @@
+{
+  "name": "standard_imghdr",
+  "package": "standard-imghdr",
+  "version": "1.0.0",
+  "title": "مكتبة standard_imghdr — مكتبة imghdr للغة APL للغة APL",
+  "description": "مكتبة imghdr للغة APL. كلمات عربية للغة APL تلف حزمة imghdr.",
+  "entry": "standard_imghdr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "standard-imghdr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "standard_imghdr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-standard_imghdr"
+}
