@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة standard_imghdr للغة APL
 
 مكتبة imghdr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `imghdr`.
